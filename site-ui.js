@@ -9,6 +9,7 @@
  }
 })();
 
+
 /* Telegram discovery prompt: secondary, non-modal conversion. */
 (() => {
  if (!document.body.matches('.site-home, .site-inner') || /\/(privacy(?:\.html)?|terms)(\/|$)/.test(location.pathname)) return;
@@ -43,7 +44,7 @@
 `;
   document.head.append(style);
   panel=document.createElement('aside');panel.className='ak-tg-prompt';panel.setAttribute('aria-labelledby','ak-tg-prompt-title');
-  panel.innerHTML='<button type="button" class="ak-tg-close" aria-label="Закрыть предложение">×</button><span class="ak-tg-label">Telegram-канал</span><h2 id="ak-tg-prompt-title">Пока не готовы записаться на встречу?</h2><p>В моём Telegram-канале я пишу о психологии бизнеса, деньгах и профессиональном развитии. Вы можете познакомиться с моим подходом ближе.</p><a class="ak-tg-link" href="https://t.me/kravtsov_av_BP" target="_blank" rel="noopener noreferrer">Читать Telegram-канал</a>';
+  panel.innerHTML='<button type="button" class="ak-tg-close" aria-label="Закрыть предложение">×</button><span class="ak-tg-label">Telegram-канал</span><h2 id="ak-tg-prompt-title">Пока не готовы записаться на встречу?</h2><p>В моём Telegram-канале я пишу о психологии бизнеса, деньгах и профессиональном развитии. Вы можете познакомиться с моим подходом ближе.</p><a class="ak-tg-link" href="https://t.me/+Qm8II15hp6czMWZi" target="_blank" rel="noopener noreferrer">Читать Telegram-канал</a>';
   panel.querySelector('.ak-tg-close').addEventListener('click',()=>hide('dismiss'));
   panel.querySelector('.ak-tg-link').addEventListener('click',()=>{goal('tg_popup_click');hide()});
   document.body.append(panel);goal('tg_popup_impression');
